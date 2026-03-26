@@ -1,0 +1,7 @@
+E:\clasesProgramacion\clase1\bin\Debug\clase1.exe.config
+E:\clasesProgramacion\clase1\bin\Debug\clase1.exe
+E:\clasesProgramacion\clase1\bin\Debug\clase1.pdb
+E:\clasesProgramacion\clase1\obj\Debug\clase1.csproj.AssemblyReference.cache
+E:\clasesProgramacion\clase1\obj\Debug\clase1.csproj.CoreCompileInputs.cache
+E:\clasesProgramacion\clase1\obj\Debug\clase1.exe
+E:\clasesProgramacion\clase1\obj\Debug\clase1.pdb
